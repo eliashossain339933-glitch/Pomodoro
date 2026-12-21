@@ -1,0 +1,6 @@
+{
+  "name": "Pomodoro",
+  "description": "A calm, tactile Pomodoro focus timer with session pacing, break rhythms, customizable intervals, and daily focus insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

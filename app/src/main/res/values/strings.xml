@@ -1,0 +1,122 @@
+<resources>
+    <string name="app_name">Pomodoro</string>
+
+    <!-- Navigation -->
+    <string name="nav_timer">Timer</string>
+    <string name="nav_stats">Stats</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Phases -->
+    <string name="phase_focus">Focus</string>
+    <string name="phase_short_break">Short Break</string>
+    <string name="phase_long_break">Long Break</string>
+
+    <!-- Timer status -->
+    <string name="status_ready">READY</string>
+    <string name="status_focusing">FOCUSING</string>
+    <string name="status_break">ON BREAK</string>
+    <string name="status_paused">PAUSED</string>
+    <string name="round_indicator">Round %1$d of %2$d</string>
+
+    <!-- Intention / Task -->
+    <string name="intention_placeholder">What are you focusing on?</string>
+    <string name="intention_dialog_title">Set Focus Intention</string>
+    <string name="intention_field_label">Task or goal</string>
+    <string name="intention_quick_picks">Quick picks</string>
+    <string name="intention_clear">Clear</string>
+    <string name="intention_save">Save</string>
+    <string name="intention_cancel">Cancel</string>
+    <string name="intention_default_label">Focus session</string>
+
+    <!-- Controls -->
+    <string name="cd_start_timer">Start timer</string>
+    <string name="cd_pause_timer">Pause timer</string>
+    <string name="cd_reset_timer">Reset current session</string>
+    <string name="cd_skip_phase">Skip to next phase</string>
+    <string name="cd_edit_intention">Edit focus intention</string>
+    <string name="cd_clear_intention">Clear focus intention</string>
+    <string name="cd_app_logo">Pomodoro timer</string>
+    <string name="cd_timer_dial">Timer progress dial, %1$s remaining</string>
+    <string name="cd_round_progress">%1$d of %2$d focus rounds completed in current cycle</string>
+
+    <!-- Quick adjust -->
+    <string name="adjust_minus_five">-5m</string>
+    <string name="adjust_minus_one">-1m</string>
+    <string name="adjust_plus_one">+1m</string>
+    <string name="adjust_plus_five">+5m</string>
+
+    <!-- Completion messages -->
+    <string name="complete_focus_message">Focus session complete. Time for a break.</string>
+    <string name="complete_focus_long_break">Cycle complete! Enjoy a long break.</string>
+    <string name="complete_break_message">Break finished. Ready to focus again?</string>
+    <string name="notification_channel_name">Session Alerts</string>
+    <string name="notification_channel_desc">Alerts when a Pomodoro focus or break session finishes</string>
+    <string name="notification_focus_done_title">Focus Session Complete</string>
+    <string name="notification_focus_done_body">Great work on %1$s. Take a well-earned break.</string>
+    <string name="notification_break_done_title">Break Complete</string>
+    <string name="notification_break_done_body">Refreshed and ready for your next focus round.</string>
+
+    <!-- Stats screen -->
+    <string name="stats_title">Focus Rhythm</string>
+    <string name="stats_subtitle">Track your daily cadence and completed sessions</string>
+    <string name="stats_today_goal">Today\'s Goal</string>
+    <string name="stats_sessions_of">%1$d of %2$d sessions</string>
+    <string name="stats_goal_reached">Daily goal reached</string>
+    <string name="stats_focus_time">Focus Time</string>
+    <string name="stats_minutes_format">%1$d min</string>
+    <string name="stats_hours_minutes_format">%1$dh %2$dm</string>
+    <string name="stats_streak">Streak</string>
+    <string name="stats_streak_days">%1$d d</string>
+    <string name="stats_weekly_title">Last 7 Days</string>
+    <string name="stats_weekly_unit">min</string>
+    <string name="stats_recent_title">Today\'s Sessions</string>
+    <string name="stats_clear_history">Clear</string>
+    <string name="stats_clear_dialog_title">Clear session history?</string>
+    <string name="stats_clear_dialog_body">This removes all recorded focus sessions and resets your streak.</string>
+    <string name="stats_clear_confirm">Clear all</string>
+    <string name="stats_empty_title">A calm slate awaits</string>
+    <string name="stats_empty_body">Complete your first focus session to see your progress and daily rhythm appear here.</string>
+    <string name="stats_start_first">Go to Timer</string>
+    <string name="cd_empty_illustration">Ceramic hourglass and terracotta plant sprout</string>
+
+    <!-- Settings screen -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_subtitle">Shape your focus cadence and desk feel</string>
+    <string name="settings_presets_title">Quick Presets</string>
+    <string name="preset_classic_title">Classic</string>
+    <string name="preset_classic_desc">25 / 5 / 15m</string>
+    <string name="preset_deep_title">Deep Work</string>
+    <string name="preset_deep_desc">50 / 10 / 20m</string>
+    <string name="preset_sprint_title">Sprint</string>
+    <string name="preset_sprint_desc">15 / 3 / 10m</string>
+    <string name="settings_intervals_title">Intervals</string>
+    <string name="setting_focus_duration">Focus session</string>
+    <string name="setting_short_break">Short break</string>
+    <string name="setting_long_break">Long break</string>
+    <string name="setting_rounds_cycle">Rounds before long break</string>
+    <string name="setting_daily_goal">Daily session goal</string>
+    <string name="unit_minutes">%1$d min</string>
+    <string name="unit_rounds">%1$d rounds</string>
+    <string name="unit_sessions">%1$d sessions</string>
+    <string name="settings_flow_title">Flow &amp; Pacing</string>
+    <string name="setting_auto_breaks">Auto-start breaks</string>
+    <string name="setting_auto_breaks_desc">Begin break countdown right after focus ends</string>
+    <string name="setting_auto_focus">Auto-start focus</string>
+    <string name="setting_auto_focus_desc">Start next focus round after a break ends</string>
+    <string name="setting_keep_screen_on">Keep screen awake</string>
+    <string name="setting_keep_screen_on_desc">Prevent sleep while the timer is running</string>
+    <string name="settings_alerts_title">Sound &amp; Alerts</string>
+    <string name="setting_sound">Completion chime</string>
+    <string name="setting_sound_desc">Play a warm bell chord when a phase ends</string>
+    <string name="setting_vibration">Haptic feedback</string>
+    <string name="setting_vibration_desc">Subtle tactile pulses on controls and completion</string>
+    <string name="setting_notifications">Background alerts</string>
+    <string name="setting_notifications_desc">Show a notification when a session completes</string>
+    <string name="notification_permission_denied">Notification permission was denied. Enable it in system settings to receive alerts.</string>
+    <string name="settings_appearance_title">Appearance</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="cd_decrease">Decrease %1$s</string>
+    <string name="cd_increase">Increase %1$s</string>
+</resources>
